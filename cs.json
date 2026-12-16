@@ -317,6 +317,30 @@
         "World.Detail.Tags": "Tagy",
         "World.Detail.ActionsHeader": "Akce:",
 
+        "World.Detail.AI_Use": "Použití AI",
+        "World.Detail.AI_Use.HumanMade": "Vytvořeno člověkem",
+        "World.Detail.AI_Use.NoneSpecified": "Nespecifikováno",
+        "World.Detail.AI_Use.GeneralUse": "Generativní AI byla použita (blíže nespecifikováno)",
+        "World.Detail.AI_Use.GeneralUseModeration": "Použití generativní AI bylo nahlášeno",
+        "World.Detail.AI_Use.Translation": "Překlady s AI",
+        "World.Detail.AI_Use.LiveInteraction": "Obsahuje živé interakce s generativní AI",
+        "World.Detail.AI_Use.Tools": "AI nástroje použity",
+        "World.Detail.AI_Use.Description": "Popis použití",
+        "World.Detail.AI_Use.HierarchyPercent": "Hierarchie tagů: {v procentech}",
+
+        "AI_ContentType.Text": "Text",
+        "AI_ContentType.Image": "Obrázky",
+        "AI_ContentType.Audio": "Audio",
+        "AI_ContentType.Video": "Video",
+        "AI_ContentType.Model": "Modely",
+        "AI_ContentType.Scene": "Scény",
+        "AI_ContentType.Code": "Kód",
+
+        "AI_UsageLevel.None" : "Žádné",
+        "AI_UsageLevel.Concepts" : "Koncepty",
+        "AI_UsageLevel.Modifications" : "Modifikace",
+        "AI_UsageLevel.Generation" : "Generace",
+
         "World.Category.Everything": "Vše",
         "World.Category.Featured": "Vybrané",
         "World.Category.PublishedWorlds": "Publikované světy",
@@ -365,6 +389,7 @@
         "World.Filter.SubmittedToGroup": "Publikované ve skupině:",
         "World.Filter.Featured": "Pouze vybrané",
         "World.Filter.MyWorlds": "Moje světy",
+        "World.Filter.GlobalFilters": "Použít globální filtry",
         "World.Filter.SessionFiltering": "Filtrování relací:",
         "World.Filter.MinimumUsers": "Minimální počet uživatelů: <b>{n}</b>",
         "World.Filter.MinimumContacts": "Minimální počet kontaktů: <b>{n}</b>",
@@ -1843,6 +1868,30 @@
         "Settings.LegacyFeatureSettings.PreserveLegacyReverbZoneHandling": "Zachovat původní způsob nakládání se zónami ozvěny",
         "Settings.LegacyFeatureSettings.PreserveLegacyReverbZoneHandling.Description": "Pokud je možnost povolena, jakýkoliv původní audio obsah s povolenou spatializací bude automaticky ignorovat zóny ozvěny pro zachování limitací původního audio systému.<br><br>Povolte tuto možnost a znovu načtěte původní obsah. Po uložení převedeného původního obsahu bude tato volba do něj \"zapečena\" a budete ji muset změnit ručně pokud tak budete chtít učinit později.",
 
+        "Settings.AI_FilteringSettings": "Filtr obsahu generativní AI",
+        "Settings.AI_FilteringSettings.FilterGenerativeAI": "Filtrovat obsah s generativní AI",
+        "Settings.AI_FilteringSettings.FilterGenerativeAI.Description": "Po zapnutí této funkce bude obsah publikovaný se tagem generativní AI ve výchozím seznamu filtrován.<br><br>Toto nemá vliv na obsah zobrazený v aktivních relacích.<br><br>Když tuto funkci zapnete, budete moci přizpůsobit filtrování tak, aby se v seznamu zobrazovaly povolené způsoby použití AI.",
+        "Settings.AI_FilteringSettings.AllowWhenHierarchyPercentIsBelow": "Povolit, když je % hodnota v hierarchii pod",
+        "Settings.AI_FilteringSettings.AllowWhenHierarchyPercentIsBelow.Description": "Pokud obsah udává, do jaké míry je vytvořen pomocí generativní AI, můžete povolit jeho zobrazení v seznamu, pokud celkové využití je pod tento procentní podíl.<br><br> Toto pravidlo má přednost před ostatními filtry uvedenými níže - umožňuje tak zobrazení obsahu v seznamu bez ohledu na konkrétní využití nebo v případě, že konkrétní využití není specifikováno.",
+        "Settings.AI_FilteringSettings.AllowTranslation": "Povolit překlad",
+        "Settings.AI_FilteringSettings.AllowTranslation.Description": "Povolit obsah, u kterého byla generativní AI použita výhradně k překladu",
+        "Settings.AI_FilteringSettings.AllowLiveInteraction": "Povolit živou interakci",
+        "Settings.AI_FilteringSettings.AllowLiveInteraction.Description": "Povolit obsah, který zahrnuje živé interakce s generativními AI systémy.",
+        "Settings.AI_FilteringSettings.AllowTextUsageLevel": "Maximální povolená míra využití pro text",
+        "Settings.AI_FilteringSettings.AllowTextUsageLevel.Description": "Jakýkoliv textový obsah, kde je míra zapojení generativní AI na této úrovni nebo nižší.",
+        "Settings.AI_FilteringSettings.AllowImageUsageLevel": "Maximální povolená míra využití pro obrázky",
+        "Settings.AI_FilteringSettings.AllowImageUsageLevel.Description": "Jakékoliv obrázky, kde je míra zapojení generativní AI na této úrovni nebo nižší.",
+        "Settings.AI_FilteringSettings.AllowAudioUsageLevel": "Maximální povolená míra využití pro audio",
+        "Settings.AI_FilteringSettings.AllowAudioUsageLevel.Description": "Jakýkoliv audio obsah, kde je míra zapojení generativní AI na této úrovni nebo nižší.",
+        "Settings.AI_FilteringSettings.AllowVideoUsageLevel": "Maximální povolená míra využití pro video",
+        "Settings.AI_FilteringSettings.AllowVideoUsageLevel.Description": "Jakýkoliv video obsah, kde je míra zapojení generativní AI na této úrovni nebo nižší.",
+        "Settings.AI_FilteringSettings.AllowModelUsageLevel": "Maximální povolená míra využití pro 3D modely",
+        "Settings.AI_FilteringSettings.AllowModelUsageLevel.Description": "Jakékoliv 3D modely, kde je míra zapojení generativní AI na této úrovni nebo nižší.",
+        "Settings.AI_FilteringSettings.AllowSceneUsageLevel": "Maximální povolená míra využití pro scény a objekty",
+        "Settings.AI_FilteringSettings.AllowSceneUsageLevel.Description": "Jakékoliv scény a objekty (hierarchie a komponenty), kde je zapojení generativní AI na této úrovni nebo nižší.",
+        "Settings.AI_FilteringSettings.AllowCodeUsageLevel": "Maximální povolená míra využití pro kód",
+        "Settings.AI_FilteringSettings.AllowCodeUsageLevel.Description": "Jakýkoliv kód, kde je míra zapojení generativní AI na této úrovni nebo nižší.",
+
         "Settings.TwitchInterfaceSettings.ChannelName": "Název Twitch kanálu",
         "Settings.TwitchInterfaceSettings.ChannelName.Description": "Tato možnost určuje výchozí název Twitch kanálu pro panel Twitch chatu v panelu ovládání kamery. To je většinou využíváno Twitch streamery, kteří si přejí vidět svůj Twitch chat.",
 
@@ -2509,6 +2558,8 @@
         "Inspector.NewSystem.Warning": "<color=red><size=125%>VAROVÁNÍ!</size></color><br> Tato komponenta je součástí nového systému,který je aktuálně ve stádiu vývoje. Můžete si s ní začít hrát, ale pamatujte si, že v ní můžeme provést změny, které budou vyžadovat abyste obsah ve kterém ji využijete aktualizovali.<br><br>Pokud chcete zajistit dlouhodobou kompatibilitu pro obsah který s touto komponentou vytvoříte, počkejte prosím než bude tato poznámka odstraněna.",
 
         "Inspector.AI_GeneratedContent.Info": "Tato komponenta slouží k označení obsahu vytvořeného pomocí generativní AI. Doporučujeme ji umístit na root objektů, které jsou vygenerovány těmito metodami. To zajistí automatické přidání tagů při uložení předmětu a případně světa, ve kterém se tyto komponenty vyskytují. Toto umožní filtrování tohoto obsahu.",
+        "Inspector.AI_GeneratedContent.OptionalDetails": "Doplňující informace o použití",
+        "Inspector.HumanMadeContent.Info": "Tato komponenta označuje hierarchii jako „Vytvořeno člověkem“, bez použití generativní AI technologie. Podrobnosti a pravidla týkající se používání této značky (tagu) naleznete v našich zásadách pro zveřejňování informací o generativní AI. Pokud se tento tag nachází na kořenu (root) uloženého prvku, vygeneruje automatickou značku, která umožní filtrování a vyhledávání obsahu.",
 
         "Inspector.ParticleSystem.BasicInfo": "Částic: {count}, FPS: {fps}, Čas simulace: {time}, Čas zadání renderu: {renderSubmitTime}, Alokace renderu: {allocationCount}",
         "Inspector.ParticleSystem.TrailInfo": "Stop: {trailCount} (capacity: {trailCapacity}), Kapacita bodů stop: {trailPointCapacity}, Alokace: {allocationCount}",
@@ -2559,6 +2610,8 @@
         "Inspector.Wizard.UnpackTexture": "Rozbalit texturu",
 
         "Inspector.Error": "<color=hero.red>Chyba! Zkontrolujte log.</color>",
+
+        "Inspector.FABRIK_Chain.ResetEffectors": "Obnov efektory do výchozích pozic",
 
         "UserInspector.Title" : "Inspektor uživatelů",
 

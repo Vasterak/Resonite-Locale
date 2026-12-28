@@ -1870,7 +1870,7 @@
 
         "Settings.AI_FilteringSettings": "Filtr obsahu generativní AI",
         "Settings.AI_FilteringSettings.FilterGenerativeAI": "Filtrovat obsah s generativní AI",
-        "Settings.AI_FilteringSettings.FilterGenerativeAI.Description": "Po zapnutí této funkce bude obsah publikovaný se tagem generativní AI ve výchozím seznamu filtrován.<br><br>Toto nemá vliv na obsah zobrazený v aktivních relacích.<br><br>Když tuto funkci zapnete, budete moci přizpůsobit filtrování tak, aby se v seznamu zobrazovaly povolené způsoby použití AI.",
+        "Settings.AI_FilteringSettings.FilterGenerativeAI.Description": "Po zapnutí této funkce bude obsah publikovaný s tagem generativní AI ve výchozím seznamu filtrován.<br><br>Toto nemá vliv na obsah zobrazený v aktivních relacích.<br><br>Když tuto funkci zapnete, budete moci přizpůsobit filtrování tak, aby se v seznamu zobrazovaly povolené způsoby použití AI.",
         "Settings.AI_FilteringSettings.AllowWhenHierarchyPercentIsBelow": "Povolit, když je % hodnota v hierarchii pod",
         "Settings.AI_FilteringSettings.AllowWhenHierarchyPercentIsBelow.Description": "Pokud obsah udává, do jaké míry je vytvořen pomocí generativní AI, můžete povolit jeho zobrazení v seznamu, pokud celkové využití je pod tento procentní podíl.<br><br> Toto pravidlo má přednost před ostatními filtry uvedenými níže - umožňuje tak zobrazení obsahu v seznamu bez ohledu na konkrétní využití nebo v případě, že konkrétní využití není specifikováno.",
         "Settings.AI_FilteringSettings.AllowTranslation": "Povolit překlad",
@@ -2559,7 +2559,7 @@
 
         "Inspector.AI_GeneratedContent.Info": "Tato komponenta slouží k označení obsahu vytvořeného pomocí generativní AI. Doporučujeme ji umístit na root objektů, které jsou vygenerovány těmito metodami. To zajistí automatické přidání tagů při uložení předmětu a případně světa, ve kterém se tyto komponenty vyskytují. Toto umožní filtrování tohoto obsahu.",
         "Inspector.AI_GeneratedContent.OptionalDetails": "Doplňující informace o použití",
-        "Inspector.HumanMadeContent.Info": "Tato komponenta označuje hierarchii jako „Vytvořeno člověkem“, bez použití generativní AI technologie. Podrobnosti a pravidla týkající se používání této značky (tagu) naleznete v našich zásadách pro zveřejňování informací o generativní AI. Pokud se tento tag nachází na kořenu (root) uloženého prvku, vygeneruje automatickou značku, která umožní filtrování a vyhledávání obsahu.",
+        "Inspector.HumanMadeContent.Info": "Tato komponenta označuje hierarchii jako „Prohlášeno za vytvořené člověkem, bez použití generativní AI technologie.“ Podrobnosti a pravidla týkající se používání této značky (tagu) naleznete v našich zásadách pro zveřejňování informací o generativní AI. Pokud se tento tag nachází na kořenu (root) uloženého prvku, vygeneruje automatickou značku, která umožní filtrování a vyhledávání obsahu.",
 
         "Inspector.ParticleSystem.BasicInfo": "Částic: {count}, FPS: {fps}, Čas simulace: {time}, Čas zadání renderu: {renderSubmitTime}, Alokace renderu: {allocationCount}",
         "Inspector.ParticleSystem.TrailInfo": "Stop: {trailCount} (capacity: {trailCapacity}), Kapacita bodů stop: {trailPointCapacity}, Alokace: {allocationCount}",
